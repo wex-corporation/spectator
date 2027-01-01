@@ -1,0 +1,68 @@
+{
+ "years": [
+  {
+   "year": 2018,
+   "cutoff": "4Q2018",
+   "new_edition": false,
+   "charts": 33,
+   "tables": 10,
+   "cover": "covers/2018.jpg"
+  },
+  {
+   "year": 2019,
+   "cutoff": "4Q2019",
+   "new_edition": false,
+   "charts": 30,
+   "tables": 15,
+   "cover": "covers/2019.jpg"
+  },
+  {
+   "year": 2020,
+   "cutoff": "4Q2020",
+   "new_edition": false,
+   "charts": 41,
+   "tables": 12,
+   "cover": "covers/2020.jpg"
+  },
+  {
+   "year": 2021,
+   "cutoff": "4Q2021",
+   "new_edition": false,
+   "charts": 36,
+   "tables": 12,
+   "cover": "covers/2021.jpg"
+  },
+  {
+   "year": 2022,
+   "cutoff": "4Q2022",
+   "new_edition": false,
+   "charts": 39,
+   "tables": 9,
+   "cover": "covers/2022.jpg"
+  },
+  {
+   "year": 2023,
+   "cutoff": "4Q2023",
+   "new_edition": false,
+   "charts": 39,
+   "tables": 10,
+   "cover": "covers/2023.jpg"
+  },
+  {
+   "year": 2024,
+   "cutoff": "4Q2024",
+   "new_edition": true,
+   "charts": 39,
+   "tables": 10,
+   "cover": "covers/2024.jpg"
+  },
+  {
+   "year": 2025,
+   "cutoff": "4Q2025",
+   "new_edition": true,
+   "charts": 39,
+   "tables": 10,
+   "cover": "covers/2025.jpg"
+  }
+ ]
+}

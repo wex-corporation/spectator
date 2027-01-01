@@ -1,0 +1,7 @@
+work/
+tools/
+shots/
+README.md
+*.pptx
+*.bak*
+.DS_Store

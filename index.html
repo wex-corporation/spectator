@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPECTATOR — 서울 부동산 시장 연간 보고서 | WRC</title>
+<meta name="description" content="위펀딩 리서치센터(WRC) SPECTATOR 2018~2025 — 오피스·리테일·호텔·물류·주거·투자 시장 데이터">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#" aria-label="SPECTATOR">
+      <span class="brand-mark">S</span>
+      <span class="brand-txt"><b>SPECTATOR</b><small data-i18n="sub">서울 부동산 시장 연간 보고서 · WRC</small></span>
+    </a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="ko" aria-pressed="true">한국어</button>
+      <button type="button" data-lang="en" aria-pressed="false">English</button>
+    </div>
+  </div>
+  <nav class="years wrap" id="years" role="tablist" aria-label="연도"></nav>
+</header>
+
+<main class="wrap" id="main">
+  <section class="hero" id="hero"></section>
+  <div class="filters" id="filters" role="group"></div>
+  <section class="grid" id="charts" aria-live="polite"></section>
+  <section class="block" id="tables-block"></section>
+  <section class="block" id="sources-block"></section>
+  <section class="block note" id="about"></section>
+</main>
+
+<footer class="foot wrap" id="foot"></footer>
+
+<div class="tip" id="tip" role="status" aria-hidden="true"></div>
+
+<dialog id="viewer" aria-label="PDF">
+  <div class="v-head">
+    <strong id="v-title"></strong>
+    <div class="v-act">
+      <a id="v-open" target="_blank" rel="noopener" class="btn ghost"></a>
+      <a id="v-dl" download class="btn ghost"></a>
+      <button type="button" id="v-close" class="btn" aria-label="닫기">✕</button>
+    </div>
+  </div>
+  <div class="v-pages" id="v-pages"></div>
+</dialog>
+
+<script src="data/bundle.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
